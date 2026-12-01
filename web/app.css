@@ -1,0 +1,35 @@
+:root{--papel:#f5f8f5;--tinta:#17392e;--verde:#16734e;--mudo:#536e62;--linea:#dce9e0;--claro:#e7f5ed;--dorado:#fff0bd;--rojo:#a03d35;--blanco:#fff;--rad:18px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font:15px/1.5 system-ui,-apple-system,sans-serif}
+.barra{padding:16px max(4vw,18px);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#103c2b;color:white}
+.marca{display:flex;align-items:center;gap:13px}.marca strong{display:block;font-size:21px;letter-spacing:-.4px}.marca small{display:block;font-size:10px;letter-spacing:.15em;color:#c1ddd0}
+.sello{background:#d5edda;color:#164f3f;border-radius:12px;width:44px;height:44px;text-align:center;font-size:30px;line-height:42px}
+.envoltura{max-width:1260px;margin:auto;padding:20px clamp(14px,4vw,44px) 28px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}nav:empty,#mensaje:empty{display:none}nav button{background:#e5ece5;color:var(--tinta)}nav button[aria-current=page]{background:var(--verde);color:white}
+button{font:inherit;font-weight:680;background:var(--verde);color:white;border:1px solid transparent;border-radius:9px;padding:8px 13px;cursor:pointer}button:hover{filter:brightness(.92)}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #bb7b1e;outline-offset:2px}
+button.sec{background:white;color:var(--verde);border-color:var(--linea)}button.peligro{background:#faebe7;color:var(--rojo)}button:disabled{opacity:.55;cursor:default}
+#sesion{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#sesion small{color:#c1ddd0}#sesion button{background:#284c40}
+.hero{padding:24px 26px;background:linear-gradient(115deg,#e0f2e8,#f0f8e8);border:1px solid #c4d9ca;border-radius:var(--rad);margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.hero p{margin:4px 0 0;color:var(--mudo)}.eyebrow{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.15em;color:var(--verde)}
+h1,h2,h3{line-height:1.16;margin:0 0 9px}h1{font-size:clamp(29px,4vw,46px);letter-spacing:-.05em}h2{font-size:22px;letter-spacing:-.025em}h3{font-size:17px}p{margin:0 0 12px}.muted{color:var(--mudo)}.big{font-size:26px;font-weight:800}
+.card{background:white;border:1px solid var(--linea);border-radius:var(--rad);padding:18px;margin-bottom:14px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:14px;align-items:start}.grid .card{margin-bottom:0}
+.campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:12px;align-items:start;margin:8px 0 12px}label{display:grid;gap:4px;font-weight:640;font-size:13px;min-width:0}
+input,select,textarea{width:100%;font:inherit;font-size:15px;color:var(--tinta);background:#fafcf9;border:1px solid #abbfb1;border-radius:8px;padding:8px;min-height:39px}input[type=checkbox]{width:auto;min-height:0}input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--rojo)}
+.field-error{color:var(--rojo);font-weight:650}.acciones{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tabla{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 9px;text-align:left;border-bottom:1px solid var(--linea);vertical-align:middle}th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mudo)}td{overflow-wrap:anywhere}tbody tr:last-child td{border-bottom:0}
+.pill{display:inline-block;border-radius:99px;padding:2px 8px;background:var(--claro);color:var(--verde);font-size:12px;font-weight:700;white-space:nowrap}.pill.alerta{background:var(--dorado);color:#473204}
+#mensaje{padding:11px 15px;margin:0 0 14px;border-radius:10px;border:1px solid #aaceb4;background:#e5f4e9;color:#184c36}#mensaje.error{border-color:#e1b2a7;background:#fff0eb;color:var(--rojo)}
+.info{background:#eef5ed;border-radius:12px;padding:13px;margin:12px 0}.resumen{display:flex;gap:18px;flex-wrap:wrap}.resumen div{min-width:105px}.resumen small{display:block;color:var(--mudo)}
+details{border-top:1px solid var(--linea);padding:9px 0}summary{cursor:pointer;font-weight:720;color:var(--verde)}
+.login{max-width:540px;margin:auto}.login .campos{grid-template-columns:1fr}.marco{margin-top:16px}.linea{background:#f6f8f4;border:1px solid var(--linea);border-radius:10px;padding:10px;margin-bottom:8px}
+footer{text-align:center;padding:14px;color:var(--mudo);font-size:12px}
+@media(max-width:640px){.hero{padding:16px}.card{padding:14px}th,td{padding:6px}.barra{padding:11px 14px}}
+
+/* Acceso individual y panel visual inspirado en una identidad sostenible. */
+.acceso{display:grid;grid-template-columns:1.05fr 1fr;min-height:560px;border-radius:24px;overflow:hidden;box-shadow:0 18px 65px #0c48221b;background:white;margin:20px auto 35px;max-width:1050px}
+.acceso-presentacion{padding:clamp(30px,5vw,65px);background:radial-gradient(circle at 90% 15%,#5fba79 0%,transparent 38%),linear-gradient(145deg,#0f4937,#18835a);color:white;display:flex;flex-direction:column;justify-content:center}
+.acceso-presentacion .eyebrow{color:#d1ffe2}.acceso-presentacion h1{font-size:clamp(32px,4vw,54px);margin:22px 0;line-height:1.09}.acceso-presentacion p{font-size:17px;color:#e8f8ee}
+.acceso-destacado{display:flex;align-items:center;gap:15px;margin-top:45px;padding:17px;background:#ffffff1c;border:1px solid #ffffff32;border-radius:15px}.acceso-destacado>span{font-size:42px}.acceso-destacado small{display:block;color:#d3f7de}
+.acceso-form{display:flex;align-items:center;justify-content:center;padding:clamp(18px,4vw,45px)}.acceso-form .card{width:100%;border:0;box-shadow:none;margin:0}.acceso-form h2{font-size:30px;margin-bottom:14px}.acceso-form .campos{grid-template-columns:1fr;gap:15px;margin:20px 0}.acceso-form input{padding:12px 13px;min-height:48px}.acceso-form form>button{width:100%;padding:13px}.acceso-cambio{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:20px;border-top:1px solid var(--linea);padding-top:16px}
+.card{box-shadow:0 3px 18px #123b2610}.hero{box-shadow:0 4px 22px #1a643010}button{transition:filter .15s,transform .15s}button:active{transform:translateY(1px)}
+@media(max-width:790px){.acceso{grid-template-columns:1fr}.acceso-presentacion{padding:25px}.acceso-presentacion h1{font-size:31px;margin:10px 0}.acceso-destacado{margin-top:14px}.acceso-form{padding:15px}}

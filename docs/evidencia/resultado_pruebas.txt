@@ -1,0 +1,13 @@
+test_01_deposito_redondeo_repeticion_y_persistencia (tests.test_flujos.Flujo.test_01_deposito_redondeo_repeticion_y_persistencia) ... ok
+test_02_invalido_aislamiento_y_permisos (tests.test_flujos.Flujo.test_02_invalido_aislamiento_y_permisos) ... ok
+test_03_asignacion_atomica_y_procesamiento (tests.test_flujos.Flujo.test_03_asignacion_atomica_y_procesamiento) ... ok
+test_04_venta_multilinea_reserva_rechazo_revision_y_cierre (tests.test_flujos.Flujo.test_04_venta_multilinea_reserva_rechazo_revision_y_cierre) ... ok
+test_05_reserva_concurrente_y_recepcion_conforme (tests.test_flujos.Flujo.test_05_reserva_concurrente_y_recepcion_conforme) ... ok
+test_06_vigencia_y_reconfirmacion (tests.test_flujos.Flujo.test_06_vigencia_y_reconfirmacion) ... ok
+test_07_correccion_restringida_e_historial_inmutable (tests.test_flujos.Flujo.test_07_correccion_restringida_e_historial_inmutable) ... ok
+test_08_persistencia_al_reiniciar_el_servidor (tests.test_flujos.Flujo.test_08_persistencia_al_reiniciar_el_servidor) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.541s
+
+OK
